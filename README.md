@@ -15,7 +15,7 @@ This is personal automation bot.
 ... But **"_ACKCHYUALLY_"** I handle this account manually quite often.
 (Quite? No, frequently 😗)
 
-### Why not GithubApp?
+### Why not GitHub App?
 Its authority management was quite hard and messy for personal usage.
 Making new account? That's simple 😊
 
